@@ -1,49 +1,27 @@
-# jupyter-exploration
-# A01 - Introduction to Jupyter Notebook
+# Jupyter Exploration — Lab 001
 
-## Course
-ITAI 1378
+**Course:** ITAI 2373
 
-## Student
-Oman Malek
+**Student:** Oman Malek
 
-## Description
+## Lab Overview
+This lab introduces GitHub, version control, and Jupyter Notebooks using Google Colab.
 
-This assignment is an introduction to working with Jupyter Notebook and Python. 
-The notebook demonstrates how Markdown cells and code cells can be used together 
-to organize information and execute Python code.
+## Activities
+- Explore GitHub repositories, issues, and pull requests.
+- Create a public repository and maintain a README.
+- Practice commits and notebook sharing.
+- Create Markdown and Python code cells in Google Colab.
+- Execute a simple Python program and observe its output.
 
-## What I Learned
+## Notebook
+[My_First_Notebook.ipynb](My_First_Notebook.ipynb)
 
-Through this assignment, I learned the basic structure of a Jupyter Notebook. 
-I practiced using a Markdown cell to add text and a code cell to write and run 
-Python code.
-
-## Code Example
-
-The notebook includes a simple Python program:
-
+```python
 print("Hello, World!")
+```
 
-When executed, the program displays:
+Output: `Hello, World!`
 
-Hello, World!
-
-## Technologies Used
-
-- Python
-- Jupyter Notebook
-- Markdown
-- GitHub
-
-## File
-
-- [My_First_Notebook.ipynb](My_First_Notebook.ipynb) — ITAI 2373 Lab 001 submission copy.
-- [A01_Oman_Malek_ITAI1378.ipynb](A01_Oman_Malek_ITAI1378.ipynb) — original ITAI 1378 notebook.
-
-## Conclusion
-
-This assignment helped me become familiar with the Jupyter Notebook environment 
-and understand the difference between Markdown cells and Python code cells. 
-These basic skills will be useful for future Python, computer vision, and AI 
-assignments in ITAI 1378.
+## Learning Outcomes
+Understand basic version control, Markdown formatting, interactive Python execution, and sharing notebooks through GitHub. These skills provide a foundation for future natural language processing coursework.
