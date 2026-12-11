@@ -38,7 +38,8 @@ Hello, World!
 
 ## File
 
-`A01_Oman_Malek_ITAI1378-2.ipynb`
+- [My_First_Notebook.ipynb](My_First_Notebook.ipynb) — ITAI 2373 Lab 001 submission copy.
+- [A01_Oman_Malek_ITAI1378.ipynb](A01_Oman_Malek_ITAI1378.ipynb) — original ITAI 1378 notebook.
 
 ## Conclusion
 
